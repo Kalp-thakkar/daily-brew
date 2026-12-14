@@ -1,0 +1,54 @@
+{
+  "id": "classic-cold-brew",
+  "slug": "classic-cold-brew",
+  "name": "Daily Brew Classic Cold Brew",
+  "pack": "200 ml x 6 pack",
+  "category": "Cold Brew",
+  "description": "Smooth, bold, and freshly steeped. Our Classic Cold Brew is slow-brewed for a naturally rich flavour and a clean finish.",
+  "price": 540,
+  "mrp": 600,
+  "discount": 10,
+  "rating": 4.8,
+  "reviewCount": 126,
+  "images": [
+    "static/images/classic-cold-brew.jpg",
+    "assets/images/cold-brew-pour.svg",
+    "assets/images/cold-brew-beans.svg"
+  ],
+  "benefits": [
+    "Slow brewed for 16 hours",
+    "Smooth taste with naturally rich coffee flavour",
+    "Ready to drink and conveniently packaged"
+  ],
+  "ingredients": "Brewed coffee and filtered water.",
+  "ingredientsDescription": "Simple ingredients, carefully brewed to preserve a smooth taste.",
+  "servingSuggestions": [
+    "Serve chilled over ice",
+    "Add milk for a creamy coffee",
+    "Mix with your favourite coffee-based recipes"
+  ],
+  "faqs": [
+    {
+      "question": "How long does Daily Brew Cold Brew last after opening?",
+      "answer": "Refrigerate at 2–6°C and finish within 7 days after opening."
+    },
+    {
+      "question": "Does this coffee contain added sugar?",
+      "answer": "This product is described as Classic Cold Brew brewed with coffee and filtered water."
+    },
+    {
+      "question": "How much caffeine does one bottle contain?",
+      "answer": "One 200 ml bottle contains about 150 mg of caffeine."
+    },
+    {
+      "question": "Can I drink it with milk?",
+      "answer": "Yes. The bottle can be enjoyed chilled on its own or diluted with milk if preferred."
+    }
+  ],
+  "reviews": [
+    {"name": "Ananya R.", "rating": 5, "date": "Demo review - 18 Nov 2026", "text": "Smooth and genuinely refreshing. The 6-pack is convenient for busy mornings."},
+    {"name": "Karan Mehta", "rating": 5, "date": "Demo review - 7 Nov 2026", "text": "Bold coffee flavour without bitterness. It tastes excellent poured over ice."},
+    {"name": "Priya S.", "rating": 4, "date": "Demo review - 29 Oct 2026", "text": "My favourite midday cold brew. Adding a little milk makes it especially creamy."}
+  ],
+  "shippingInformation": "Packed safely and dispatched as described in the Daily Brew support policy."
+}

@@ -1,0 +1,17 @@
+[theme]
+base = "light"
+primaryColor = "#A75D2E"
+backgroundColor = "#F8F1E5"
+secondaryBackgroundColor = "#FFF9F0"
+textColor = "#482411"
+borderColor = "#E6D7C3"
+font = "'Lora':https://fonts.googleapis.com/css2?family=Lora:wght@400;500;600;700&display=swap"
+headingFont = "'Playfair Display':https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&display=swap"
+baseRadius = "large"
+buttonRadius = "medium"
+showWidgetBorder = true
+paddingTop = "0"
+paddingBottom = "1.5rem"
+
+[server]
+enableStaticServing = true
